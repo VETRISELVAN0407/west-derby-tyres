@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" width="640" height="760" role="img" aria-label="Tyre promotional artwork">
+<defs>
+<linearGradient id="rimg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3e6e9"/><stop offset=".5" stop-color="#8c939a"/><stop offset="1" stop-color="#c9cdd1"/></linearGradient>
+<radialGradient id="hubg" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#f1f3f4"/><stop offset="1" stop-color="#6d747a"/></radialGradient>
+</defs><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#25292C"/><stop offset="1" stop-color="#0d0e0f"/></linearGradient></defs><rect width="640" height="760" fill="url(#bg)"/>
+<rect width="640" height="760" fill="url(#bg)"/>
+<path d="M640 0V330L240 760H640z" fill="#F5B82E"/>
+<path d="M0 0H200L0 200z" fill="#F5B82E" opacity=".9"/>
+<g transform="translate(290 360) rotate(-20) scale(2.5)"><circle r="100" fill="#0a0b0c"/>
+<circle r="93" fill="none" stroke="#25292c" stroke-width="15" stroke-dasharray="8.2 5"/>
+<circle r="93" fill="none" stroke="#14171a" stroke-width="15" stroke-dasharray="1.6 11.6" stroke-dashoffset="-4"/>
+<circle r="85" fill="none" stroke="#000" stroke-width="2.4"/>
+<circle r="78" fill="#141618" stroke="#2c3236" stroke-width="1.2"/>
+<circle r="70" fill="none" stroke="#2f353a" stroke-width="5" stroke-dasharray="1.4 3.2"/>
+<circle r="61" fill="none" stroke="#F5B82E" stroke-width="1.8"/>
+<circle r="56" fill="#0c0d0e"/>
+<circle r="51" fill="url(#rimg)"/>
+<circle r="44" fill="#262a2d"/>
+<path transform="rotate(0)" d="M-7,-15 L-10,-41 A43 43 0 0 1 10,-41 L7,-15 Z" fill="url(#rimg)" stroke="#5b6167" stroke-width=".6"/><path transform="rotate(72)" d="M-7,-15 L-10,-41 A43 43 0 0 1 10,-41 L7,-15 Z" fill="url(#rimg)" stroke="#5b6167" stroke-width=".6"/><path transform="rotate(144)" d="M-7,-15 L-10,-41 A43 43 0 0 1 10,-41 L7,-15 Z" fill="url(#rimg)" stroke="#5b6167" stroke-width=".6"/><path transform="rotate(216)" d="M-7,-15 L-10,-41 A43 43 0 0 1 10,-41 L7,-15 Z" fill="url(#rimg)" stroke="#5b6167" stroke-width=".6"/><path transform="rotate(288)" d="M-7,-15 L-10,-41 A43 43 0 0 1 10,-41 L7,-15 Z" fill="url(#rimg)" stroke="#5b6167" stroke-width=".6"/>
+<circle r="14" fill="url(#hubg)" stroke="#4a5056" stroke-width=".8"/>
+<circle transform="rotate(0) translate(0,-8.5)" r="2.1" fill="#3b4045"/><circle transform="rotate(72) translate(0,-8.5)" r="2.1" fill="#3b4045"/><circle transform="rotate(144) translate(0,-8.5)" r="2.1" fill="#3b4045"/><circle transform="rotate(216) translate(0,-8.5)" r="2.1" fill="#3b4045"/><circle transform="rotate(288) translate(0,-8.5)" r="2.1" fill="#3b4045"/>
+<circle r="3.2" fill="#23272a"/>
+<circle cx="0" cy="-47.5" r="2.4" fill="#F5B82E"/></g>
+<g fill="#151719" opacity=".9"><path d="M420 760l220-250v60L470 760z"/></g>
+</svg>

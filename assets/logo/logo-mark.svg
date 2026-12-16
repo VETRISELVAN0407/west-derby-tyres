@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="West Derby Tyres">
+<circle cx="32" cy="32" r="31" fill="#151719"/>
+<circle cx="32" cy="32" r="27" fill="none" stroke="#25292C" stroke-width="7" stroke-dasharray="4.2 2.6"/>
+<circle cx="32" cy="32" r="22" fill="none" stroke="#F5B82E" stroke-width="2.4"/>
+<path d="M19 24l5.2 17 5.3-11 5.3 11L40 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="miter" stroke-linecap="square" transform="translate(2.5 .5)"/>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Mobile tyre service van illustration">
+<defs>
+<linearGradient id="rimg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3e6e9"/><stop offset=".5" stop-color="#8c939a"/><stop offset="1" stop-color="#c9cdd1"/></linearGradient>
+<radialGradient id="hubg" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#f1f3f4"/><stop offset="1" stop-color="#6d747a"/></radialGradient>
+</defs><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d3236"/><stop offset="1" stop-color="#151719"/></linearGradient></defs><rect width="800" height="500" fill="url(#bg)"/>
+<circle cx="650" cy="110" r="48" fill="#F5B82E" opacity=".95"/>
+<g fill="#1a1d1f"><path d="M40 330v-70l50-40 50 40v70z"/><path d="M180 330v-110l40-30 40 30v110z"/><path d="M620 330v-90l45-38 45 38v90z"/></g>
+<rect y="330" width="800" height="170" fill="#0d0e0f"/>
+<rect y="328" width="800" height="5" fill="#3a4044"/>
+<g stroke="#F5B82E" stroke-width="6" stroke-dasharray="46 30"><line x1="0" y1="440" x2="800" y2="440"/></g>
+<g>
+<rect x="190" y="248" width="300" height="110" fill="#f2f2ee"/>
+<path d="M490 278h70l50 40v40H490z" fill="#e4e4de"/>
+<path d="M505 288h48l34 28H505z" fill="#25292C"/>
+<rect x="190" y="316" width="300" height="22" fill="#F5B82E"/>
+<text x="340" y="333" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="14" letter-spacing="3" fill="#151719">MOBILE TYRE SERVICE</text>
+<rect x="190" y="352" width="420" height="10" fill="#151719"/>
+</g>
+<g transform="translate(270 365) rotate(0) scale(0.42)"><circle r="100" fill="#0a0b0c"/>
+<circle r="93" fill="none" stroke="#25292c" stroke-width="15" stroke-dasharray="8.2 5"/>
+<circle r="93" fill="none" stroke="#14171a" stroke-width="15" stroke-dasharray="1.6 11.6" stroke-dashoffset="-4"/>
+<circle r="85" fill="none" stroke="#000" stroke-width="2.4"/>
+<circle r="78" fill="#141618" stroke="#2c3236" stroke-width="1.2"/>
+<circle r="70" fill="none" stroke="#2f353a" stroke-width="5" stroke-dasharray="1.4 3.2"/>
+<circle r="61" fill="none" stroke="#F5B82E" stroke-width="1.8"/>
+<circle r="56" fill="#0c0d0e"/>
+<circle r="51" fill="url(#rimg)"/>
+<circle r="44" fill="#262a2d"/>
+<path transform="rotate(0)" d="M-7,-15 L-10,-41 A43 43 0 0 1 10,-41 L7,-15 Z" fill="url(#rimg)" stroke="#5b6167" stroke-width=".6"/><path transform="rotate(72)" d="M-7,-15 L-10,-41 A43 43 0 0 1 10,-41 L7,-15 Z" fill="url(#rimg)" stroke="#5b6167" stroke-width=".6"/><path transform="rotate(144)" d="M-7,-15 L-10,-41 A43 43 0 0 1 10,-41 L7,-15 Z" fill="url(#rimg)" stroke="#5b6167" stroke-width=".6"/><path transform="rotate(216)" d="M-7,-15 L-10,-41 A43 43 0 0 1 10,-41 L7,-15 Z" fill="url(#rimg)" stroke="#5b6167" stroke-width=".6"/><path transform="rotate(288)" d="M-7,-15 L-10,-41 A43 43 0 0 1 10,-41 L7,-15 Z" fill="url(#rimg)" stroke="#5b6167" stroke-width=".6"/>
+<circle r="14" fill="url(#hubg)" stroke="#4a5056" stroke-width=".8"/>
+<circle transform="rotate(0) translate(0,-8.5)" r="2.1" fill="#3b4045"/><circle transform="rotate(72) translate(0,-8.5)" r="2.1" fill="#3b4045"/><circle transform="rotate(144) translate(0,-8.5)" r="2.1" fill="#3b4045"/><circle transform="rotate(216) translate(0,-8.5)" r="2.1" fill="#3b4045"/><circle transform="rotate(288) translate(0,-8.5)" r="2.1" fill="#3b4045"/>
+<circle r="3.2" fill="#23272a"/>
+<circle cx="0" cy="-47.5" r="2.4" fill="#F5B82E"/></g><g transform="translate(540 365) rotate(0) scale(0.42)"><circle r="100" fill="#0a0b0c"/>
+<circle r="93" fill="none" stroke="#25292c" stroke-width="15" stroke-dasharray="8.2 5"/>
+<circle r="93" fill="none" stroke="#14171a" stroke-width="15" stroke-dasharray="1.6 11.6" stroke-dashoffset="-4"/>
+<circle r="85" fill="none" stroke="#000" stroke-width="2.4"/>
+<circle r="78" fill="#141618" stroke="#2c3236" stroke-width="1.2"/>
+<circle r="70" fill="none" stroke="#2f353a" stroke-width="5" stroke-dasharray="1.4 3.2"/>
+<circle r="61" fill="none" stroke="#F5B82E" stroke-width="1.8"/>
+<circle r="56" fill="#0c0d0e"/>
+<circle r="51" fill="url(#rimg)"/>
+<circle r="44" fill="#262a2d"/>
+<path transform="rotate(0)" d="M-7,-15 L-10,-41 A43 43 0 0 1 10,-41 L7,-15 Z" fill="url(#rimg)" stroke="#5b6167" stroke-width=".6"/><path transform="rotate(72)" d="M-7,-15 L-10,-41 A43 43 0 0 1 10,-41 L7,-15 Z" fill="url(#rimg)" stroke="#5b6167" stroke-width=".6"/><path transform="rotate(144)" d="M-7,-15 L-10,-41 A43 43 0 0 1 10,-41 L7,-15 Z" fill="url(#rimg)" stroke="#5b6167" stroke-width=".6"/><path transform="rotate(216)" d="M-7,-15 L-10,-41 A43 43 0 0 1 10,-41 L7,-15 Z" fill="url(#rimg)" stroke="#5b6167" stroke-width=".6"/><path transform="rotate(288)" d="M-7,-15 L-10,-41 A43 43 0 0 1 10,-41 L7,-15 Z" fill="url(#rimg)" stroke="#5b6167" stroke-width=".6"/>
+<circle r="14" fill="url(#hubg)" stroke="#4a5056" stroke-width=".8"/>
+<circle transform="rotate(0) translate(0,-8.5)" r="2.1" fill="#3b4045"/><circle transform="rotate(72) translate(0,-8.5)" r="2.1" fill="#3b4045"/><circle transform="rotate(144) translate(0,-8.5)" r="2.1" fill="#3b4045"/><circle transform="rotate(216) translate(0,-8.5)" r="2.1" fill="#3b4045"/><circle transform="rotate(288) translate(0,-8.5)" r="2.1" fill="#3b4045"/>
+<circle r="3.2" fill="#23272a"/>
+<circle cx="0" cy="-47.5" r="2.4" fill="#F5B82E"/></g>
+<g transform="translate(160 150)"><path d="M0 -50a38 38 0 0 0 -38 38c0 28 38 74 38 74s38-46 38-74a38 38 0 0 0 -38-38z" fill="#F5B82E"/><circle cy="-12" r="15" fill="#151719"/></g>
+<g stroke="#F5B82E" stroke-width="3" stroke-dasharray="6 8" fill="none"><path d="M160 130 C 230 120 280 160 330 240"/></g>
+</svg>
