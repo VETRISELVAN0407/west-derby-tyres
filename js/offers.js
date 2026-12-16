@@ -8,7 +8,10 @@
   const set = (id, text) => { const el = document.getElementById(id); if (el) el.textContent = text; };
   const img = document.getElementById('offerImg');
   img.src = O.image; img.alt = O.imageAlt || '';
-  set('offerHeadline', O.headline);
+  const hl = document.getElementById('offerHeadline');
+  const parts = String(O.headline).split(/(?<=\.)\s+/);
+  hl.textContent = parts[0];
+  if (parts.length > 1) { hl.append(document.createElement('br')); const em = document.createElement('em'); em.textContent = parts.slice(1).join(' '); hl.append(em); }
   set('offerText', O.text);
   set('offerValidity', O.validity);
   set('offerCta', O.cta);

@@ -275,3 +275,10 @@
 .fab-dock .fab i { color: inherit; display: inline-block; line-height: 1; }
 .fab-dock .fab--map i { color: var(--black); }
 .fab-dock .fab--emergency i, .fab-dock .fab--call i { color: #fff; }
+@media (max-width: 767.98px) {
+  .offer-media { display: block; min-height: 170px; }
+  .offer-media::after { background: linear-gradient(0deg, #121314, transparent 70%); }
+  .offer-media img { object-position: 35% 40%; }
+  .offer-body { padding: 1.3rem 1.3rem 1.5rem; }
+  .offer-body h2 { font-size: 1.9rem; }
+}

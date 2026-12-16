@@ -82,8 +82,8 @@ window.WDT_CONFIG = {
   /* Sample content only — replace with a real offer (or set enabled:false). */
   offer: {
     enabled: true,
-    image: "assets/images/offer.svg",
-    imageAlt: "Tyre promotional artwork",
+    image: "assets/images/offer.webp",
+    imageAlt: "Black performance tyre with alloy wheel and yellow brake caliper",
     sampleLabel: "Sample offer content",     // set to "" once the offer is real
     eyebrow: "Welcome to West Derby Tyres",
     headline: "DRIVE BETTER. SAVE MORE.",
