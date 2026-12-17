@@ -28,7 +28,7 @@ window.WDT_CONFIG = {
   },
 
   address: {
-    lines: ["[Shop address line 1 — REPLACE]", "[Town / City]", "[Postcode]"],
+    lines: ["12 Sample Road, West Derby", "Liverpool", "L12 3AB"],   // DUMMY address — REPLACE
     mapsUrl: "https://maps.google.com/?q=West+Derby+Tyres", // REPLACE with your Google Maps share link
     mapsEmbedUrl: ""                                // OPTIONAL: paste the src of Google Maps ▸ Share ▸ Embed a map
   },
