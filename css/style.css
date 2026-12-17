@@ -1255,3 +1255,5 @@ body.modal-open .fab-dock { display: none; }
   .brand img.brand-mark { height: 3.4vw; max-height: 58px; }
   .brand--footer img.brand-mark { height: 48px; max-height: none; }
 }
+
+.hero-chev, .hero-feat { display: none; }
