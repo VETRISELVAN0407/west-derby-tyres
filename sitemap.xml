@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- REPLACE the domain with your live website address -->
-  <url>
-    <loc>https://www.example.com/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://www.example.com/</loc></url>
+  <url><loc>https://www.example.com/services.html</loc></url>
+  <url><loc>https://www.example.com/tyres.html</loc></url>
+  <url><loc>https://www.example.com/about.html</loc></url>
+  <url><loc>https://www.example.com/book.html</loc></url>
+  <url><loc>https://www.example.com/contact.html</loc></url>
 </urlset>

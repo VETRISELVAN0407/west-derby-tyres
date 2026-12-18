@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Book a fitting | West Derby Tyres</title>
+<meta name="description" content="Book a tyre fitting at West Derby Tyres: choose shop or mobile, pick a date and time and send your request on WhatsApp.">
+<meta name="theme-color" content="#1D1048">
+<meta property="og:title" content="Book a fitting | West Derby Tyres">
+<meta property="og:description" content="Book a tyre fitting at West Derby Tyres: choose shop or mobile, pick a date and time and send your request on WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link href="css/site.css?v=82" rel="stylesheet">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr">
+  <a class="brand" href="index.html" aria-label="West Derby Tyres — home"><img src="assets/logo/logo.png" width="49" height="46" alt=""><b>West <i>Derby</i> <u>Tyres</u></b></a>
+  <nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="services.html">Services</a><a href="tyres.html">Tyre guide</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="btn" href="book.html">Book now</a></nav>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span></button>
+</header>
+<main id="main">
+
+<section class="phero on-ink">
+  <div class="phero__txt"><h1 class="h-xl" id="bkH" data-r>Book your <em>tyre fitting.</em></h1><p class="lead" data-r style="--i:1">Choose the shop or our mobile service, pick a time and send the request. We reply on WhatsApp to confirm.</p></div>
+  <div class="phero__img"><img src="assets/images/service-shop.webp" width="600" height="430" alt="Racks of tyres in the workshop"></div>
+</section>
+<section class="sec on-bone" aria-label="Booking form"><div class="wrap">
+  <div class="formgrid">
+    <form class="form" id="bookForm" novalidate>
+      <fieldset data-r><legend>1. Where?</legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="service" value="shop"><span>Visit the shop<small>Drive in, we do the rest.</small></span></label>
+          <label class="choice"><input type="radio" name="service" value="home"><span>Mobile service<small>We come to your address.</small></span></label>
+        </div><p class="err note" id="e-service" role="alert" style="color:#c2310b;font-weight:600"></p>
+      </fieldset>
+      <fieldset data-r><legend>2. Your vehicle</legend>
+        <div class="two">
+          <div class="fld"><label for="bVeh">Vehicle type</label><select id="bVeh"></select><p class="err" id="e-veh" role="alert"></p></div>
+          <div class="fld"><label for="bSize">Tyre size (optional)</label><input id="bSize" type="text" placeholder="e.g. 205/55 R16"></div>
+        </div>
+      </fieldset>
+      <fieldset data-r><legend>3. Date and time</legend>
+        <div class="fld" style="max-width:320px"><label for="bDate">Date (then choose a time)</label><input id="bDate" type="date"><p class="err" id="e-date" role="alert"></p></div>
+        <div class="slots" id="slots" role="radiogroup" aria-label="Available times"></div>
+        <p class="err" id="e-slot" role="alert" style="color:#c2310b;font-weight:600"></p>
+      </fieldset>
+      <fieldset data-r><legend>4. About you</legend>
+        <div class="two">
+          <div class="fld"><label for="bName">Name</label><input id="bName" type="text" autocomplete="name"><p class="err" id="e-name" role="alert"></p></div>
+          <div class="fld"><label for="bPhone">Phone</label><input id="bPhone" type="tel" inputmode="tel" autocomplete="tel"><p class="err" id="e-phone" role="alert"></p></div>
+        </div>
+        <div class="fld"><label for="bNotes">Anything else? (optional)</label><textarea id="bNotes" rows="3"></textarea></div>
+      </fieldset>
+      <div><button class="btn btn--ink" type="submit">Send on WhatsApp</button><p class="note" style="margin-top:14px">Your request opens in WhatsApp. Nothing is reserved until our team replies to confirm. Nothing is stored on this website.</p></div>
+      <div id="bDone" class="panel" hidden role="status"><p class="h-m">Request ready.</p><p style="margin-top:10px">If WhatsApp did not open, <a id="bResend" href="#" target="_blank" rel="noopener" style="color:var(--volt)">open it again</a>.</p></div>
+    </form>
+    <aside class="aside" data-r style="--i:1" aria-label="Your booking so far">
+      <h2 class="h-m" style="color:var(--volt)">Your booking</h2>
+      <div class="sum"><div><dt>Service</dt><dd id="sumService">—</dd></div><div><dt>When</dt><dd id="sumWhen">—</dd></div><div><dt>Vehicle</dt><dd id="sumVeh">—</dd></div></div>
+      <div><dt>Prefer to talk?</dt><dd><a data-link="tel" data-cfg="contact.phoneDisplay" href="#"></a></dd></div>
+      <div><dt>Open</dt><dd><ul class="hours" data-hours style="font-size:16px"></ul></dd></div>
+    </aside>
+  </div>
+</div></section>
+<section class="strip" aria-label="Gallery" data-r><img src="assets/images/crop-car.webp" width="630" height="470" alt="A black car in a dark garage" loading="lazy" ><img src="assets/images/crop-tyre.webp" width="600" height="600" alt="A tyre on a black alloy wheel with yellow caliper" loading="lazy" ><img src="assets/images/crop-tread.webp" width="381" height="380" alt="Close-up of tyre tread on wet tarmac" loading="lazy" ></section>
+</main>
+<a class="fab" data-link="tel" href="#" aria-label="Emergency: call us now" title="Emergency call"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.600l2.200-2.200a1 1 0 0 1 1-.25 11.400 11.400 0 0 0 3.600.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.250.2 2.450.6 3.600a1 1 0 0 1-.25 1z"/></svg></a>
+<footer class="ftr">
+  <div class="wrap ftr__cols" data-r>
+    <div>
+      <h4>West Derby Tyres</h4>
+      <p class="lead" style="font-size:20px" data-cfg="company.description"></p>
+      <p style="margin-top:18px"><a class="tlink" href="book.html">Book a fitting</a></p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="tyres.html">Tyre guide</a></li><li><a href="about.html">About</a></li><li><a href="book.html">Book online</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul><li><a href="book.html?service=shop">Visit our shop</a></li><li><a href="book.html?service=home">Mobile tyre service</a></li><li><a data-link="emergency" href="#">24/7 emergency enquiry</a></li></ul>
+    </div>
+    <div>
+      <h4>Find us</h4>
+      <address style="font-style:normal" data-address></address>
+      <p style="margin-top:12px"><a data-link="tel" data-cfg="contact.phoneDisplay" href="#"></a><br><a data-link="mail" data-cfg="contact.email" href="#"></a></p>
+    </div>
+  </div>
+  <p class="ftr__big" aria-hidden="true">West Derby Tyres</p>
+  <div class="ftr__bar"><span>&copy; <span data-year></span> <span data-cfg="company.name"></span></span><span>Bookings are requests until our team confirms them.</span></div>
+</footer>
+<script src="js/config.js?v=40"></script>
+<script src="js/site.js?v=52"></script>
+</body>
+</html>
