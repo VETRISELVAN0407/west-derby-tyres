@@ -1,0 +1,48 @@
+/* ==========================================================================
+   WEST DERBY TYRES — blue preloader (tyre artwork, brand, progress, percentage)
+   ========================================================================== */
+#preloader { overflow: hidden; display: grid; place-items: center; background: radial-gradient(80% 60% at 50% 38%, #06143a, #02071c 70%); }
+.pl-inner { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 0; padding: 0; position: relative; }
+.pl-art { width: clamp(620px, 100vw, 1180px); aspect-ratio: 1536 / 594; background: url('../assets/images/preloader-art.webp') center top / 100% auto no-repeat; margin-bottom: -2.2rem; flex: none;
+  -webkit-mask-image: linear-gradient(180deg, #000 78%, transparent); mask-image: linear-gradient(180deg, #000 78%, transparent); animation: plIn 1s var(--ease) both; }
+.pl-brand { display: flex; align-items: center; gap: 1rem; position: relative; animation: plUp .8s .15s var(--ease) both; }
+.pl-brand img { height: clamp(44px, 6vw, 66px); width: auto; filter: drop-shadow(0 0 14px rgba(30, 112, 255, .7)); }
+.pl-brand span { font-family: var(--font-b); font-style: italic; font-weight: 800; text-transform: uppercase; letter-spacing: -.005em; font-size: clamp(1.9rem, 5.2vw, 3.3rem); line-height: 1; color: #fff; padding: 0; white-space: nowrap; }
+.pl-brand b { color: #1E8BFF; text-shadow: 0 0 22px rgba(30, 139, 255, .55); }
+.pl-tag { display: flex; align-items: center; gap: 1rem; margin: .7rem 0 1.7rem; font-size: clamp(.7rem, 1.7vw, 1rem); letter-spacing: .32em; text-transform: uppercase; color: rgba(255, 255, 255, .92); animation: plUp .8s .25s var(--ease) both; }
+.pl-tag i { width: clamp(28px, 8vw, 70px); height: 1px; background: rgba(255, 255, 255, .55); }
+.pl-bar { width: min(500px, 74vw); height: 12px; border-radius: 999px; background: rgba(120, 150, 220, .12); border: 1px solid rgba(120, 150, 220, .35); overflow: hidden; padding: 2px; animation: plUp .8s .35s var(--ease) both; }
+.pl-bar span { display: block; height: 100%; width: 0; transform: none; animation: none; border-radius: 999px; background: linear-gradient(90deg, #1E8BFF, #6CC0FF); box-shadow: 0 0 14px rgba(47, 139, 255, .9); }
+.pl-pct { margin: 1rem 0 0; font-size: clamp(.95rem, 2vw, 1.15rem); color: #fff; letter-spacing: .01em; animation: plUp .8s .45s var(--ease) both; }
+.pl-pct b { color: #1E8BFF; font-weight: 700; margin-left: .9rem; display: inline-block; min-width: 3ch; text-align: left; }
+@keyframes plIn { from { opacity: 0; transform: scale(.94); } to { opacity: 1; transform: none; } }
+@keyframes plUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@media (max-width: 575.98px) { .pl-art { width: 150vw; margin-bottom: -1.2rem; } .pl-inner { overflow: visible; } }
+@media (prefers-reduced-motion: reduce) { .pl-art, .pl-brand, .pl-tag, .pl-bar, .pl-pct { animation: none; } }
+
+/* edge blending + mobile fit */
+#preloader { background: radial-gradient(90% 70% at 50% 35%, #030d2c, #01051a 75%); }
+.pl-art { -webkit-mask-image: radial-gradient(ellipse 58% 80% at 50% 48%, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse 58% 80% at 50% 48%, #000 55%, transparent 100%); }
+@media (max-width: 575.98px) {
+  .pl-inner { overflow: hidden; }
+  .pl-art { width: 100%; aspect-ratio: 1 / .85; background-size: auto 100%; background-position: 52% top; margin-bottom: -1rem;
+    -webkit-mask-image: radial-gradient(ellipse 60% 70% at 50% 48%, #000 50%, transparent 100%); mask-image: radial-gradient(ellipse 60% 70% at 50% 48%, #000 50%, transparent 100%); }
+  .pl-brand { gap: .6rem; }
+  .pl-brand span { font-size: 1.55rem; }
+  .pl-brand img { height: 40px; }
+  .pl-tag { letter-spacing: .2em; gap: .6rem; }
+}
+
+/* Smaller overall */
+.pl-art { width: clamp(480px, 74vw, 880px); margin-bottom: -1.6rem; }
+.pl-brand img { height: clamp(36px, 4.6vw, 50px); }
+.pl-brand span { font-size: clamp(1.5rem, 3.8vw, 2.5rem); }
+.pl-tag { font-size: clamp(.62rem, 1.3vw, .8rem); margin: .5rem 0 1.3rem; }
+.pl-bar { width: min(380px, 70vw); height: 10px; }
+.pl-pct { font-size: clamp(.85rem, 1.6vw, 1rem); margin-top: .8rem; }
+@media (max-width: 575.98px) {
+  .pl-art { width: 88%; margin-bottom: -.8rem; }
+  .pl-brand span { font-size: 1.3rem; }
+  .pl-brand img { height: 34px; }
+  .pl-bar { width: 68vw; }
+}

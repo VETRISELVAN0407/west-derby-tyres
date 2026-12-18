@@ -1,0 +1,25 @@
+/* ==========================================================================
+   WEST DERBY TYRES — mobile bottom menu bar (< 768px)
+   ========================================================================== */
+.bnav { display: none; }
+@media (max-width: 767.98px) {
+  .navbar-toggler, #mainNav { display: none !important; }
+  .site-header .navbar > .container { justify-content: center; }
+  body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
+  body.modal-open .bnav { display: none; }
+
+  .bnav { display: grid; grid-template-columns: repeat(5, 1fr); align-items: end; position: fixed; z-index: 1045; left: 0; right: 0; bottom: 0;
+    padding: .35rem .3rem calc(.35rem + env(safe-area-inset-bottom)); background: linear-gradient(180deg, rgba(5, 16, 46, .96), rgba(2, 7, 24, .98)); backdrop-filter: blur(12px);
+    border-top: 1.5px solid #0B5BFF; box-shadow: 0 -8px 28px rgba(11, 91, 255, .35); }
+  .bnav__item { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .2rem; min-height: 52px; padding: .3rem 0; border: 0; background: none; color: rgba(255, 255, 255, .72); text-decoration: none; font-family: var(--font-b); font-size: .68rem; font-weight: 600; line-height: 1; position: relative; -webkit-tap-highlight-color: transparent; }
+  .bnav__item > i { font-size: 1.3rem; transition: transform .2s var(--ease), color .2s; }
+  .bnav__item.is-active { color: #fff; }
+  .bnav__item.is-active > i { color: #2F8BFF; filter: drop-shadow(0 0 8px rgba(47, 139, 255, .8)); transform: translateY(-1px); }
+  .bnav__item.is-active::before { content: ''; position: absolute; top: -.35rem; left: 28%; right: 28%; height: 3px; border-radius: 0 0 4px 4px; background: #2F8BFF; box-shadow: 0 0 10px #2F8BFF; }
+  .bnav__book { color: #fff; cursor: pointer; }
+  .bnav__ico { width: 52px; height: 52px; margin-top: -1.55rem; display: grid; place-items: center; border-radius: 50%; font-size: 1.4rem; background: linear-gradient(180deg, #3A93FF, #0B5BFF); border: 3px solid #030a1e; box-shadow: 0 0 0 1.5px #2F8BFF, 0 8px 20px rgba(11, 91, 255, .65); }
+  .bnav__book .bnav__lbl { margin-top: .05rem; }
+
+  /* lift the quick-action rail above the bar */
+  .rail { bottom: calc(86px + env(safe-area-inset-bottom)); }
+}

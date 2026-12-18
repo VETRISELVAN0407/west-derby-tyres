@@ -1,0 +1,81 @@
+/* ==========================================================================
+   WEST DERBY TYRES — multipage additions (inner-page banner, detail grid, CTA band)
+   Uses the same indigo + yellow tokens as style.css.
+   ========================================================================== */
+
+/* ---------- Inner-page banner ---------- */
+.page-banner { position: relative; isolation: isolate; overflow: hidden; background: var(--black); color: #fff; padding: calc(var(--head-h) + clamp(2.5rem, 6vw, 4.5rem)) 0 clamp(2.5rem, 5vw, 4rem); border-bottom: 4px solid var(--yellow); }
+.page-banner::before { content: ''; position: absolute; inset: 0; z-index: -2; background: url('../assets/images/hero.webp') center / cover no-repeat; opacity: .35; }
+.page-banner::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(3, 9, 20, .96) 0%, rgba(5, 13, 36, .8) 55%, rgba(5, 13, 36, .45) 100%); }
+.page-title { font-family: var(--font-h); font-weight: 800; font-style: italic; text-transform: uppercase; letter-spacing: .01em; line-height: .98; font-size: clamp(2.6rem, 7vw, 5rem); margin: 0 0 1rem; color: #fff; }
+.page-title em { color: var(--yellow); font-style: italic; }
+.page-lead { max-width: 38rem; margin: 0; font-size: clamp(1rem, 1.6vw, 1.2rem); line-height: 1.6; color: rgba(255, 255, 255, .8); }
+
+/* Sections that follow a banner sit flush under it */
+.page-banner + .section--service { margin-top: 0; padding-top: clamp(2.5rem, 5vw, 4rem); }
+.page-banner + .section--reviews { padding-top: clamp(2.5rem, 5vw, 4rem); }
+.svc-head--hidden { display: none; }
+
+/* ---------- Services detail grid ---------- */
+.section--detail { background: var(--off); padding: clamp(3rem, 7vw, 5.5rem) 0; }
+.section--detail .svc-title { color: var(--black); }
+.section--detail .svc-title em { color: #0A52E0; }
+.section--detail .svc-sub { color: var(--muted); }
+.section--detail .eyebrow { color: #0A52E0; }
+.section--detail .svc-head { margin-bottom: clamp(1.8rem, 4vw, 2.8rem); }
+.svc-detail { height: 100%; display: flex; flex-direction: column; align-items: flex-start; gap: .8rem; background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--yellow); border-radius: 14px; padding: 1.8rem; transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
+.svc-detail:hover { transform: translateY(-5px); box-shadow: 0 18px 36px -18px rgba(5, 13, 36, .45); }
+.svc-detail .sd-ico { width: 54px; height: 54px; display: grid; place-items: center; border-radius: 14px; background: var(--black); color: var(--yellow); font-size: 1.5rem; }
+.svc-detail h3 { margin: .3rem 0 0; font-family: var(--font-h); font-weight: 800; text-transform: uppercase; letter-spacing: .03em; font-size: 1.6rem; color: var(--black); }
+.svc-detail p { margin: 0 0 .6rem; flex: 1; color: var(--muted); line-height: 1.65; }
+.svc-detail .btn-wdt { padding: .8rem 1.2rem; font-size: .95rem; }
+
+/* ---------- CTA band ---------- */
+.cta-band { position: relative; background: linear-gradient(100deg, var(--charcoal), var(--black)); color: #fff; padding: clamp(2.2rem, 5vw, 3.4rem) 0; overflow: hidden; border-top: 4px solid var(--yellow); }
+.cta-band::before { content: ''; position: absolute; right: -60px; top: -60px; width: 340px; height: 340px; border-radius: 50%; border: 36px solid rgba(36, 120, 255, .08); pointer-events: none; }
+.cta-band__in { display: flex; align-items: center; justify-content: space-between; gap: 1.6rem 2.5rem; flex-wrap: wrap; position: relative; }
+.cta-band .eyebrow { margin-bottom: .4rem; }
+.cta-band h2 { margin: 0; font-family: var(--font-h); font-weight: 800; font-style: italic; text-transform: uppercase; font-size: clamp(2rem, 4.4vw, 3.2rem); line-height: 1; color: #fff; }
+.cta-band h2 em { color: var(--yellow); font-style: italic; }
+.cta-band__btns { display: flex; gap: .9rem; flex-wrap: wrap; }
+
+@media (max-width: 575.98px) {
+  .page-banner { padding-top: calc(var(--head-h) + 2rem); }
+  .cta-band__btns, .cta-band__btns .btn-wdt { width: 100%; }
+}
+
+/* Reviewer names were inheriting the dark body colour on the dark review cards */
+.rev-name, .rev-name b { color: #fff; }
+
+/* ==========================================================================
+   Electric-blue theme tuning (matches the approved hero mockup)
+   ========================================================================== */
+.btn-wdt--yellow, .btn-wdt--yellow:hover, .btn-wdt--yellow:focus-visible,
+.book-widget .btn-wdt, .book-widget .btn-wdt:hover, #offerCta, #offerCta:hover { color: #fff; }
+.btn-wdt--yellow, .book-widget .btn-wdt, #offerCta, .btn-wdt--send, .btn-wdt--yellow.btn-wdt--xl {
+  background: linear-gradient(180deg, #2F8BFF, #0B5BFF); border-color: #2F8BFF;
+  box-shadow: 0 10px 28px -8px rgba(20, 110, 255, .7);
+}
+.btn-wdt--yellow:hover, .book-widget .btn-wdt:hover { background: linear-gradient(180deg, #5AA6FF, #1E70FF); }
+.bw-head h3, .bw-head h3 i { color: #fff; }
+.bw-head { background: linear-gradient(90deg, #0B5BFF 0 66%, transparent 66.2%); }
+.svc-ico, .rev-avatar, .offer-media::before, .service-card--home .service-tag { color: #fff; }
+
+/* Hero: silver line + glowing blue accent line, like the mockup */
+.hero-title .t1 { background: linear-gradient(180deg, #fff 10%, #9db0cc 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero-title em { background: linear-gradient(90deg, #0B5BFF, #3FA2FF 80%); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; filter: drop-shadow(0 0 18px rgba(30, 120, 255, .55)); }
+.hero-photo { filter: saturate(1.35) brightness(1.12) contrast(1.05); }
+.hero-bg::after { background: radial-gradient(60% 55% at 78% 88%, rgba(20, 110, 255, .38), transparent 70%), linear-gradient(0deg, rgba(3, 9, 20, .8), transparent 45%); }
+.svc-bar { box-shadow: 0 0 40px -6px rgba(30, 120, 255, .55), inset 0 0 24px rgba(30, 120, 255, .12); }
+.site-header.is-scrolled, .site-header.menu-open { background: rgba(5, 13, 36, .94); }
+.fab--map, .fab-dock .fab--map { background: #1E70FF; color: #fff; }
+
+/* Light sections (services detail) use the cool off-white */
+.section--detail { background: #EEF4FF; }
+.svc-detail h3 { color: #050D24; }
+.hero-lead b, .hero-trust i, .hero-feat i { color: #5DB0FF; }
+
+/* Mobile: booking widget header fills the full width */
+@media (max-width: 767.98px) {
+  .bw-head { background: linear-gradient(90deg, #0B5BFF, #2F8BFF); }
+}

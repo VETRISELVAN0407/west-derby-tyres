@@ -46,7 +46,8 @@ window.WDT_CONFIG = {
     facebook: "",
     instagram: "",
     youtube: "",
-    tiktok: ""
+    x: "",
+    linkedin: ""
   },
 
   /* ------------------------------ BOOKING ------------------------------ */
